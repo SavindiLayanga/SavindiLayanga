@@ -23,7 +23,17 @@ I am Savindi Layanga, I am a software engineering student currently pursuing a B
 
 ### 🏆 GitHub Trophies
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SavindiLayanga&theme=algolia&no-frame=true&margin-w=10&row=1&column=6" />
+  <img src="https://gitshine.com/trophy?username=SavindiLayanga&theme=algolia&no-frame=true&margin-w=10&row=1&column=6" />
+</p>
+
+### 🔥 GitHub Streak
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SavindiLayanga&theme=algolia&hide_border=true" />
+</p>
+
+### 📊 Contribution Graph
+<p align="center">
+  <img src="https://gitshine.com/graph?username=SavindiLayanga&theme=github-compact&hide_border=true" />
 </p>
 
 ### 💻 Tech Stack:
